@@ -1,4 +1,4 @@
-# PHP File Explorer - Features Documentation
+# PHP File Explorer
 
 ## Overview
 A Material Design 3-based web file management system with cinematic UI, built with PHP backend and JavaScript frontend. It provides both secure admin access and shareable links for collaboration.
